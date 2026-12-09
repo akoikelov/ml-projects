@@ -1,0 +1,1 @@
+{"name": "M5: «чуткий», мягче — учитель K3, сильный шум, шаг 1e-3, 20 эпох", "hidden": 16, "params": 10539, "teacher": "K3", "threshold": 0.94, "ref_score": 0.2998220640569395, "epoch": 14, "fah_target": 0.5, "confirm_2of3": true, "bank_share": 0.1, "hard_share": 0.35, "noise": "сильный", "distill_alpha": 0.5, "distill_t": 2.0, "lr": 0.001, "epochs": 20}

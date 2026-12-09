@@ -1,0 +1,1 @@
+{"name": "K2: 35% трудных + 10% банка (как H5), выбор по шуму", "threshold": 0.91, "ref_recall": 0.3870106761565836, "epoch": 7, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.1, "hard_share": 0.35, "noise": "средний", "sel_snrs": ["как есть", "10 дБ", "5 дБ", "0 дБ"]}

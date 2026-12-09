@@ -1,0 +1,1 @@
+{"name": "H1: S0 + 15% трудных негативов (раунд 1)", "threshold": 0.93, "ref_recall": 0.6263345195729537, "epoch": 6, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.15, "hard_share": 0.15, "mine_round": 1}

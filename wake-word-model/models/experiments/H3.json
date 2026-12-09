@@ -1,0 +1,1 @@
+{"name": "H3: 25% трудных, 10 эпох (раунд 1 — по H1)", "threshold": 0.935, "ref_recall": 0.6405693950177936, "epoch": 3, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.15, "hard_share": 0.25, "mine_round": 1}

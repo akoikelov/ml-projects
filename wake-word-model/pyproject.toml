@@ -1,0 +1,49 @@
+[project]
+name = "akylai-wake-word"
+version = "0.1.0"
+description = "Wake-word модель «АкылАй»: работа со звуком, аугментации, обучение и оценка"
+readme = "SETUP.md"
+requires-python = ">=3.12,<3.14"
+dependencies = [
+    # Модель и признаки
+    "torch==2.15.0",              # CRNN, тензоры, загрузка весов и Silero VAD (TorchScript)
+    "torchaudio==2.11.1",         # MelSpectrogram, ресемплинг, SpecAugment, μ-law
+    # Чтение и анализ звука
+    "soundfile==0.14.0",          # чтение WAV/FLAC/OGG (основной способ загрузки)
+    "librosa==0.11.0",            # ресемплинг, mel/MFCC, визуализация
+    "numpy==2.5.5",
+    "scipy==1.18.1",              # фильтры, WAV (код устройства)
+    # Аугментации
+    "audiomentations==0.43.1",    # шум, RIR, скорость, высота тона, сдвиг, кодеки
+    "torch-audiomentations==0.12.0",  # аугментации батчами на GPU
+    "pyroomacoustics==0.10.1",    # симуляция комнат, генерация RIR
+    # Данные и метрики
+    "pandas==3.1.2",
+    "pyarrow==26.0.1",            # parquet датасета akylai v2
+    "huggingface-hub==2.5.0",     # скачивание датасета
+    "scikit-learn==1.9.1",        # сплиты, ROC/AUC
+    "matplotlib==3.11.2",
+]
+
+[project.optional-dependencies]
+# Микрофон и код устройства (Akylai_SS_GRun_client). На Mac сначала: brew install portaudio
+device = [
+    "pyaudio==0.2.14",
+    "requests",
+    "geocoder",
+    "pillow",
+    "opencv-python",
+]
+
+[dependency-groups]
+# Ноутбуки и инструменты разработки: ставятся uv sync по умолчанию
+dev = [
+    "jupyterlab>=4.2",
+    "ipykernel==7.4.0",
+    "nbclient",
+    "nbformat",
+]
+
+[tool.uv]
+package = false          # это набор ноутбуков и скриптов, а не устанавливаемый пакет
+default-groups = ["dev"]

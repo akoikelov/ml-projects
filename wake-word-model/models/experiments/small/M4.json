@@ -1,0 +1,1 @@
+{"name": "M4: «тихоня 3» — учитель K2, 35% банка вместо трудных (другие данные)", "hidden": 16, "params": 10539, "teacher": "K2", "threshold": 0.905, "ref_score": 0.32829181494661924, "epoch": 4, "fah_target": 0.5, "confirm_2of3": true, "bank_share": 0.35, "hard_share": 0.0, "noise": "средний", "distill_alpha": 0.5, "distill_t": 2.0, "lr": 0.002, "epochs": 12}

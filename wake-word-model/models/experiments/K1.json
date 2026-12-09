@@ -1,0 +1,1 @@
+{"name": "K1: 35% банка (как B3), выбор по шуму", "threshold": 0.95, "ref_recall": 0.3567615658362989, "epoch": 9, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.35, "hard_share": 0.0, "noise": "средний", "sel_snrs": ["как есть", "10 дБ", "5 дБ", "0 дБ"]}

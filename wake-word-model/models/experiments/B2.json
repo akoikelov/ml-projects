@@ -1,0 +1,1 @@
+{"name": "B2: D0 + 20% банка + эхо 30%", "threshold": 0.73, "ref_recall": 0.8576512455516014, "epoch": 6, "bank_share": 0.2, "p_rir": 0.3, "bank_hours": 10.0}

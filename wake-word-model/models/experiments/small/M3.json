@@ -1,0 +1,1 @@
+{"name": "M3: «тихоня 2» — учитель H1, трудные негативы, средний шум", "hidden": 16, "params": 10539, "teacher": "H1", "threshold": 0.885, "ref_score": 0.37900355871886116, "epoch": 11, "fah_target": 0.5, "confirm_2of3": true, "bank_share": 0.1, "hard_share": 0.35, "noise": "средний", "distill_alpha": 0.5, "distill_t": 2.0, "lr": 0.002, "epochs": 12}
