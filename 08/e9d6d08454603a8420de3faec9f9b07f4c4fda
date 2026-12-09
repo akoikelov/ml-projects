@@ -1,0 +1,205 @@
+wake-word-model/akylai_wake_word.ipynb
+  h_c4faabe64bde4c 1-4262
+  h_c4faabe64bde4c 4263-7351
+wake-word-model/SETUP.md
+  s_71fe85b683000e::t_ec648f986ef3c5 46,53,60-62
+  s_71fe85b683000e::t_ac624ab0284b50 118
+  s_71fe85b683000e::t_ecfcc31a36b8c0 9,12,18,21,23-45,47-52,54-58,68,71,77,86
+  s_71fe85b683000e::t_f1d695ce09b124 1-8,10-11,13-17,19-20,22,59,63-67,69-70,72-76,78-85,87-117,119-132
+wake-word-model/Akylai_SS_GRun_client/wake_model/wake.py
+  h_c4faabe64bde4c 81
+  s_2b14b4281f0b71::t_0c3d5438cabbd4 83
+  s_2b14b4281f0b71::t_98d872ef3eafe5 84-86
+  h_c4faabe64bde4c 1-80,82,87-95
+wake-word-model/models/akylay_kws_finetuned_20261203_1359.json
+  h_c4faabe64bde4c 1-37
+wake-word-model/.gitignore
+  s_71fe85b683000e::t_6c162b58b43002 7
+  s_71fe85b683000e::t_ea8d7a8cd47107 4-6
+  s_71fe85b683000e::t_256f8ea1328ff3 8
+  h_c4faabe64bde4c 1-3
+wake-word-model/Akylai_SS_GRun_client/wake_model/model.py
+  h_c4faabe64bde4c 103
+  h_c4faabe64bde4c 1-102,104-248
+sberbank-housing/eda.ipynb
+  h_c4faabe64bde4c 47,49,80,82,112,114,575,586,588,600,612,614,622,629,637,649,651,825,894,896,1161,1163,1190,1192,1358,1371,1373,1458,1474,1476,4438,4464,4466,4920,4935,4937,4962,4964,4975,5006,5008,5025-5032,5035,5057,5059,5062-5066,5086,5088-5089,5102,5104-5105,5117,5119-5120,5144,5146-5147,5163,5165-5166,5182,5184-5185,5204,5206-5207,5225,5227-5228,5250,5252-5253,5273,5275-5276,5299,5301-5302,5325,5327-5328,5372
+wake-word-model/.python-version
+  h_c4faabe64bde4c 1
+wake-word-model/Akylai_SS_GRun_client/wake_model/README.md
+  h_c4faabe64bde4c 1-93
+wake-word-model/README.md
+  h_c4faabe64bde4c 1-400
+wake-word-model/household_noise.ipynb
+  h_c4faabe64bde4c 1-4906
+wake-word-model/html/ROADMAP_WEEK.html
+  h_c4faabe64bde4c 1-579
+wake-word-model/html/WAKE_MODEL_ANALYSIS.html
+  h_c4faabe64bde4c 1-1421
+wake-word-model/models/akylay_kws_finetuned_20261203_1427.json
+  h_c4faabe64bde4c 1-69
+wake-word-model/models/ensembles/M1_M2_and.json
+  h_c4faabe64bde4c 1-28
+wake-word-model/models/ensembles/M1_M3_mean_w.json
+  h_c4faabe64bde4c 1-28
+wake-word-model/models/experiments/B1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/B2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/B3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/C1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/C2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/C3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/D0.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/D1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/D2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/D3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E0.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E4.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E5.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E6.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/E7.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/H1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/H2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/H3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/H4.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/H5.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/K1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/K2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/K3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N4.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N5.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/N6.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/R0.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/S0.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/V0.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/V1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/V1h.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/V2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/V2h.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/small/M1.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/small/M2.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/small/M3.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/small/M4.json
+  h_c4faabe64bde4c 1
+wake-word-model/models/experiments/small/M5.json
+  h_c4faabe64bde4c 1
+wake-word-model/negatives_bank.ipynb
+  h_c4faabe64bde4c 1-563
+wake-word-model/pyproject.toml
+  h_c4faabe64bde4c 1-49
+wake-word-model/training/README.md
+  h_c4faabe64bde4c 1-33
+wake-word-model/training/eval_far_per_hour.ipynb
+  h_c4faabe64bde4c 1-1174
+wake-word-model/training/eval_noise.ipynb
+  h_c4faabe64bde4c 1-176
+wake-word-model/training/train_00_common.ipynb
+  h_c4faabe64bde4c 1-1012
+wake-word-model/training/train_01_base.ipynb
+  h_c4faabe64bde4c 1-325
+wake-word-model/training/train_02_noise_mix.ipynb
+  h_c4faabe64bde4c 1-229
+wake-word-model/training/train_03_live.ipynb
+  h_c4faabe64bde4c 1-255
+wake-word-model/training/train_04_voices.ipynb
+  h_c4faabe64bde4c 1-395
+wake-word-model/training/train_05_clones.ipynb
+  h_c4faabe64bde4c 1-327
+wake-word-model/training/train_06_negatives_bank.ipynb
+  h_c4faabe64bde4c 1-202
+wake-word-model/training/train_07_hard_mining.ipynb
+  h_c4faabe64bde4c 1-1338
+wake-word-model/training/train_08_hard_mining_v2.ipynb
+  h_c4faabe64bde4c 1-1428
+wake-word-model/training/train_09_balance.ipynb
+  h_c4faabe64bde4c 1-1702
+wake-word-model/training/train_10_high_voices_noise.ipynb
+  h_c4faabe64bde4c 1-648
+wake-word-model/training/train_11_ensemble.ipynb
+  h_c4faabe64bde4c 1-3297
+wake-word-model/training/train_11_ensemble_run1.ipynb
+  h_c4faabe64bde4c 1-2633
+wake-word-model/uv.lock
+  h_c4faabe64bde4c 1-2742
+wake-word-model/voice_clone.ipynb
+  h_c4faabe64bde4c 1-2375
+wake-word-model/wake.py
+  h_c4faabe64bde4c 1-191
+wake-word-model/wake_before_ensemble.py
+  h_c4faabe64bde4c 1-131
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "08e9d6d08454603a8420de3faec9f9b07f4c4fda",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  },
+  "sessions": {
+    "s_2b14b4281f0b71": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1796126551846",
+        "model": "unknown"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    },
+    "s_71fe85b683000e": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "9dc059ea-5b71-4449-9a60-67ebba50e8cc",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
