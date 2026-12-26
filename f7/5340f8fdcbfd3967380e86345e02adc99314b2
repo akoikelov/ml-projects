@@ -1,0 +1,87 @@
+sign-language-model/lessons/03_live_predict.py
+  s_1a85575135a5c4::t_d7f3188de03f71 1-75
+sign-language-model/space/app.py
+  h_c4faabe64bde4c 1-163
+sign-language-model/lessons/04_spell.py
+  s_1a85575135a5c4::t_e0177efbad4a25 1-107
+sign-language-model/lessons/01_live_hand.py
+  s_1a85575135a5c4::t_b05cb8ee3f1872 1-50
+sign-language-model/lessons/02_collect.py
+  s_1a85575135a5c4::t_3cbd328b5d34d1 1-110,112-138
+  s_1a85575135a5c4::t_d50078d01cbaab 111
+sign-language-model/.gitignore
+  h_c4faabe64bde4c 1-6
+sign-language-model/.gradio/certificate.pem
+  h_c4faabe64bde4c 1-31
+sign-language-model/README.md
+  h_c4faabe64bde4c 1-93
+sign-language-model/lessons/05_motion_live.py
+  h_c4faabe64bde4c 1-97
+sign-language-model/lessons/05_record_motion.py
+  h_c4faabe64bde4c 1-78
+sign-language-model/lessons/06_alphabet_live.py
+  h_c4faabe64bde4c 1-208
+sign-language-model/lessons/06_collect_alphabet.py
+  h_c4faabe64bde4c 1-217
+sign-language-model/lessons/hand_features.py
+  h_c4faabe64bde4c 1-126
+sign-language-model/notebooks/00_intro.ipynb
+  h_c4faabe64bde4c 1-550
+sign-language-model/notebooks/01_hand_landmarks.ipynb
+  h_c4faabe64bde4c 1-647
+sign-language-model/notebooks/02_collect_dataset.ipynb
+  h_c4faabe64bde4c 1-949
+sign-language-model/notebooks/03_train_classifier.ipynb
+  h_c4faabe64bde4c 1-826
+sign-language-model/notebooks/04_letters_to_words.ipynb
+  h_c4faabe64bde4c 1-929
+sign-language-model/notebooks/05_motion_letters.ipynb
+  h_c4faabe64bde4c 1-1654
+sign-language-model/notebooks/06_full_alphabet.ipynb
+  h_c4faabe64bde4c 1-1845
+sign-language-model/notebooks/07_review.ipynb
+  h_c4faabe64bde4c 1-1184
+sign-language-model/requirements.txt
+  h_c4faabe64bde4c 1-6
+sign-language-model/scripts/_path.py
+  h_c4faabe64bde4c 1-7
+sign-language-model/scripts/collect_data.py
+  h_c4faabe64bde4c 1-97
+sign-language-model/scripts/extract_from_images.py
+  h_c4faabe64bde4c 1-56
+sign-language-model/scripts/live_demo.py
+  h_c4faabe64bde4c 1-91
+sign-language-model/scripts/train.py
+  h_c4faabe64bde4c 1-80
+sign-language-model/space/README.md
+  h_c4faabe64bde4c 1-26
+sign-language-model/space/requirements.txt
+  h_c4faabe64bde4c 1-5
+sign-language-model/src/dataset.py
+  h_c4faabe64bde4c 1-33
+sign-language-model/src/draw.py
+  h_c4faabe64bde4c 1-45
+sign-language-model/src/landmarks.py
+  h_c4faabe64bde4c 1-99
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "f75340f8fdcbfd3967380e86345e02adc99314b2",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  },
+  "sessions": {
+    "s_1a85575135a5c4": {
+      "agent_id": {
+        "tool": "github-copilot-jetbrains",
+        "id": "1797436094433",
+        "model": "unknown"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
