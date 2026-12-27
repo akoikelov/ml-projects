@@ -2,7 +2,7 @@
 
 Нужно:
     models/alphabet_model.joblib  из ноутбука 06_full_alphabet.ipynb
-    models/motion_model.joblib    из ноутбука 05 (необязательно; без него J и Z не работают)
+    models/motion_model.joblib    из ноутбука 06, шаг 11 (или 05); без него J и Z не работают
 
 Управление: BACKSPACE стереть букву, C очистить, Q выход.
 """
@@ -32,7 +32,7 @@ motion_path = ROOT / 'models' / 'motion_model.joblib'
 if motion_path.exists():
     mb = joblib.load(motion_path)
     if mb.get('demo'):
-        print('motion_model обучена на демо-данных: J и Z отключены. Запиши клипы (урок 5) и переобучи.')
+        print('motion_model обучена на демо-данных: J и Z отключены. Запиши клипы (05_record_motion.py) и перезапусти шаг 11 ноутбука 06.')
     else:
         motion_model, MOTION_T = mb['model'], mb['T']
         MOTION_THRESHOLD = mb.get('trim_threshold', 0.1)
