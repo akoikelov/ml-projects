@@ -1,0 +1,28 @@
+{
+ "name": "M1+M2 (И)",
+ "members": [
+  {
+   "tag": "M1",
+   "hidden": 16,
+   "path": "models/experiments/small/M1.pth"
+  },
+  {
+   "tag": "M2",
+   "hidden": 16,
+   "path": "models/experiments/small/M2.pth"
+  }
+ ],
+ "mode": "И",
+ "weights": [
+  1.0,
+  1.0
+ ],
+ "threshold": 0.865,
+ "confirm_2of3": true,
+ "fah_target": 0.5,
+ "params": 21078,
+ "budget": 25387,
+ "test_fah_worst": 0.8677877198395557,
+ "holdout_recall": 0.5134228187919463,
+ "holdout_noise": 0.24384787472035796
+}

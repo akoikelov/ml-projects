@@ -1,0 +1,579 @@
+<!DOCTYPE html>
+<html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="color-scheme" content="light dark"><title>Роадмап на неделю: новая wake-word модель «АкылАй»</title>
+<style>
+:root{--bg:#fbfaf8;--panel:#ffffff;--fg:#1d1f24;--muted:#5f6673;--line:#e4e2dd;--soft:#f3f1ec;--zebra:#f8f7f4;
+--accent:#3b5bdb;--accent-soft:#e8edff;--code-bg:#f5f4f0;--inline:#ece9e2;--h:#111318}
+@media (prefers-color-scheme:dark){:root{--bg:#14161a;--panel:#1b1e23;--fg:#dfe2e7;--muted:#99a1ad;--line:#2c3038;--soft:#22262c;--zebra:#1f2227;
+--accent:#8ea6ff;--accent-soft:#232c4a;--code-bg:#0f1115;--inline:#2a2e36;--h:#f2f4f7}}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--fg);font:18px/1.75 "Inter","Segoe UI",-apple-system,BlinkMacSystemFont,Roboto,"Helvetica Neue",Arial,sans-serif;
+-webkit-font-smoothing:antialiased;text-rendering:optimizeLegibility}
+.topbar{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.topbar .in{max-width:1240px;margin:0 auto;padding:10px 28px;display:flex;gap:6px;flex-wrap:wrap;align-items:center}
+.topbar .brand{font-weight:700;margin-right:14px;color:var(--h);font-size:15px;letter-spacing:.2px}
+.topbar a{font-size:14.5px;text-decoration:none;color:var(--muted);padding:5px 12px;border-radius:999px}
+.topbar a:hover{background:var(--soft);color:var(--fg)}.topbar a.cur{background:var(--accent-soft);color:var(--accent);font-weight:600}
+.layout{max-width:1240px;margin:0 auto;padding:0 28px;display:grid;grid-template-columns:260px minmax(0,1fr);gap:56px}
+aside{position:sticky;top:64px;align-self:start;max-height:calc(100vh - 80px);overflow:auto;padding:36px 0 24px;font-size:14.5px;line-height:1.45}
+aside .lbl{text-transform:uppercase;font-size:12px;letter-spacing:.08em;color:var(--muted);font-weight:700;margin-bottom:10px}
+aside ul{list-style:none;margin:0;padding:0}aside li{margin:0}
+aside a{display:block;color:var(--muted);text-decoration:none;padding:5px 10px;border-left:2px solid var(--line)}
+aside a:hover{color:var(--fg);border-left-color:var(--muted)}aside a.active{color:var(--accent);border-left-color:var(--accent);font-weight:600}
+aside ul ul a{padding-left:24px;font-size:13.5px}
+article{max-width:76ch;padding:40px 0 120px;min-width:0}
+h1,h2,h3,h4{color:var(--h);line-height:1.25;font-weight:700;letter-spacing:-.01em}
+h1{font-size:2.3em;margin:.2em 0 .6em;letter-spacing:-.02em}
+h2{font-size:1.55em;margin:2.6em 0 .7em;padding-top:.2em}
+h2::before{content:"";display:block;width:44px;height:4px;border-radius:2px;background:var(--accent);margin-bottom:14px}
+h3{font-size:1.22em;margin:2em 0 .5em}h4{font-size:1.05em;margin:1.6em 0 .4em;color:var(--muted)}
+p{margin:0 0 1.05em}strong{color:var(--h)}a{color:var(--accent);text-underline-offset:3px}
+hr{display:none}
+ul,ol{padding-left:1.4em;margin:0 0 1.1em}li{margin:.35em 0}li>ul,li>ol{margin:.3em 0}
+li::marker{color:var(--muted)}
+li.task{list-style:none;position:relative;padding-left:.4em}
+li.task::before{content:"";position:absolute;left:-1.45em;top:.38em;width:16px;height:16px;border:2px solid var(--muted);border-radius:5px}
+code{font-variant-ligatures:none;font:.86em/1.5 "JetBrains Mono","SF Mono",ui-monospace,Menlo,Consolas,monospace;background:var(--inline);padding:.12em .4em;border-radius:5px;overflow-wrap:anywhere}
+.codehilite,pre{background:var(--code-bg)!important;border:1px solid var(--line);border-radius:12px;margin:1.3em 0 1.6em;overflow:auto}
+.codehilite pre,pre{margin:0;padding:16px 20px;line-height:1.5;border:0;background:none!important}
+.codehilite code,pre code{background:none;padding:0;font-size:14.5px;overflow-wrap:normal}
+.tbl{overflow-x:auto;margin:1.4em 0 1.8em;border:1px solid var(--line);border-radius:12px;background:var(--panel)}
+table{border-collapse:collapse;width:100%;font-size:15.5px;line-height:1.5}
+th,td{padding:10px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--soft);color:var(--h);font-weight:650;font-size:14px;white-space:nowrap}
+tbody tr:nth-child(even) td{background:var(--zebra)}tbody tr:last-child td{border-bottom:0}
+td code{font-size:.82em;white-space:nowrap;overflow-wrap:normal}
+h1 code,h2 code,h3 code{font-size:.85em;background:none;padding:0}
+blockquote{margin:1.4em 0;padding:14px 20px;background:var(--accent-soft);border-left:4px solid var(--accent);border-radius:0 12px 12px 0;color:var(--fg)}
+blockquote p:last-child{margin:0}
+@media (max-width:980px){.layout{grid-template-columns:1fr;gap:0}aside{position:static;max-height:none;padding:20px 0 0;border-bottom:1px solid var(--line)}
+article{padding-top:16px}body{font-size:17px}}
+@media print{.topbar,aside{display:none}.layout{display:block}article{max-width:none;padding:0}}
+
+pre { line-height: 125%; }
+td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #000000; background-color: #ffffc0; padding-left: 5px; padding-right: 5px; }
+.codehilite .hll { background-color: #ffffcc }
+.codehilite { background: #f8f8f8; }
+.codehilite .c { color: #3D7B7B; font-style: italic } /* Comment */
+.codehilite .err { border: 1px solid #F00 } /* Error */
+.codehilite .k { color: #008000; font-weight: bold } /* Keyword */
+.codehilite .o { color: #666 } /* Operator */
+.codehilite .ch { color: #3D7B7B; font-style: italic } /* Comment.Hashbang */
+.codehilite .cm { color: #3D7B7B; font-style: italic } /* Comment.Multiline */
+.codehilite .cp { color: #9C6500 } /* Comment.Preproc */
+.codehilite .cpf { color: #3D7B7B; font-style: italic } /* Comment.PreprocFile */
+.codehilite .c1 { color: #3D7B7B; font-style: italic } /* Comment.Single */
+.codehilite .cs { color: #3D7B7B; font-style: italic } /* Comment.Special */
+.codehilite .gd { color: #A00000 } /* Generic.Deleted */
+.codehilite .ge { font-style: italic } /* Generic.Emph */
+.codehilite .ges { font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.codehilite .gr { color: #E40000 } /* Generic.Error */
+.codehilite .gh { color: #000080; font-weight: bold } /* Generic.Heading */
+.codehilite .gi { color: #008400 } /* Generic.Inserted */
+.codehilite .go { color: #717171 } /* Generic.Output */
+.codehilite .gp { color: #000080; font-weight: bold } /* Generic.Prompt */
+.codehilite .gs { font-weight: bold } /* Generic.Strong */
+.codehilite .gu { color: #800080; font-weight: bold } /* Generic.Subheading */
+.codehilite .gt { color: #04D } /* Generic.Traceback */
+.codehilite .kc { color: #008000; font-weight: bold } /* Keyword.Constant */
+.codehilite .kd { color: #008000; font-weight: bold } /* Keyword.Declaration */
+.codehilite .kn { color: #008000; font-weight: bold } /* Keyword.Namespace */
+.codehilite .kp { color: #008000 } /* Keyword.Pseudo */
+.codehilite .kr { color: #008000; font-weight: bold } /* Keyword.Reserved */
+.codehilite .kt { color: #B00040 } /* Keyword.Type */
+.codehilite .m { color: #666 } /* Literal.Number */
+.codehilite .s { color: #BA2121 } /* Literal.String */
+.codehilite .na { color: #687822 } /* Name.Attribute */
+.codehilite .nb { color: #008000 } /* Name.Builtin */
+.codehilite .nc { color: #00F; font-weight: bold } /* Name.Class */
+.codehilite .no { color: #800 } /* Name.Constant */
+.codehilite .nd { color: #A2F } /* Name.Decorator */
+.codehilite .ni { color: #717171; font-weight: bold } /* Name.Entity */
+.codehilite .ne { color: #CB3F38; font-weight: bold } /* Name.Exception */
+.codehilite .nf { color: #00F } /* Name.Function */
+.codehilite .nl { color: #767600 } /* Name.Label */
+.codehilite .nn { color: #00F; font-weight: bold } /* Name.Namespace */
+.codehilite .nt { color: #008000; font-weight: bold } /* Name.Tag */
+.codehilite .nv { color: #19177C } /* Name.Variable */
+.codehilite .ow { color: #A2F; font-weight: bold } /* Operator.Word */
+.codehilite .w { color: #BBB } /* Text.Whitespace */
+.codehilite .mb { color: #666 } /* Literal.Number.Bin */
+.codehilite .mf { color: #666 } /* Literal.Number.Float */
+.codehilite .mh { color: #666 } /* Literal.Number.Hex */
+.codehilite .mi { color: #666 } /* Literal.Number.Integer */
+.codehilite .mo { color: #666 } /* Literal.Number.Oct */
+.codehilite .sa { color: #BA2121 } /* Literal.String.Affix */
+.codehilite .sb { color: #BA2121 } /* Literal.String.Backtick */
+.codehilite .sc { color: #BA2121 } /* Literal.String.Char */
+.codehilite .dl { color: #BA2121 } /* Literal.String.Delimiter */
+.codehilite .sd { color: #BA2121; font-style: italic } /* Literal.String.Doc */
+.codehilite .s2 { color: #BA2121 } /* Literal.String.Double */
+.codehilite .se { color: #AA5D1F; font-weight: bold } /* Literal.String.Escape */
+.codehilite .sh { color: #BA2121 } /* Literal.String.Heredoc */
+.codehilite .si { color: #A45A77; font-weight: bold } /* Literal.String.Interpol */
+.codehilite .sx { color: #008000 } /* Literal.String.Other */
+.codehilite .sr { color: #A45A77 } /* Literal.String.Regex */
+.codehilite .s1 { color: #BA2121 } /* Literal.String.Single */
+.codehilite .ss { color: #19177C } /* Literal.String.Symbol */
+.codehilite .bp { color: #008000 } /* Name.Builtin.Pseudo */
+.codehilite .fm { color: #00F } /* Name.Function.Magic */
+.codehilite .vc { color: #19177C } /* Name.Variable.Class */
+.codehilite .vg { color: #19177C } /* Name.Variable.Global */
+.codehilite .vi { color: #19177C } /* Name.Variable.Instance */
+.codehilite .vm { color: #19177C } /* Name.Variable.Magic */
+.codehilite .il { color: #666 } /* Literal.Number.Integer.Long */
+@media (prefers-color-scheme:dark){ td.linenos .normal { color: #6e7681; background-color: #0d1117; padding-left: 5px; padding-right: 5px; }
+span.linenos { color: #6e7681; background-color: #0d1117; padding-left: 5px; padding-right: 5px; }
+td.linenos .special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
+span.linenos.special { color: #e6edf3; background-color: #6e7681; padding-left: 5px; padding-right: 5px; }
+.codehilite { background: #0d1117; color: #E6EDF3 }
+.codehilite .c { color: #8B949E; font-style: italic } /* Comment */
+.codehilite .err { color: #F85149 } /* Error */
+.codehilite .esc { color: #E6EDF3 } /* Escape */
+.codehilite .g { color: #E6EDF3 } /* Generic */
+.codehilite .k { color: #FF7B72 } /* Keyword */
+.codehilite .l { color: #A5D6FF } /* Literal */
+.codehilite .n { color: #E6EDF3 } /* Name */
+.codehilite .o { color: #FF7B72; font-weight: bold } /* Operator */
+.codehilite .x { color: #E6EDF3 } /* Other */
+.codehilite .p { color: #E6EDF3 } /* Punctuation */
+.codehilite .ch { color: #8B949E; font-style: italic } /* Comment.Hashbang */
+.codehilite .cm { color: #8B949E; font-style: italic } /* Comment.Multiline */
+.codehilite .cp { color: #8B949E; font-weight: bold; font-style: italic } /* Comment.Preproc */
+.codehilite .cpf { color: #8B949E; font-style: italic } /* Comment.PreprocFile */
+.codehilite .c1 { color: #8B949E; font-style: italic } /* Comment.Single */
+.codehilite .cs { color: #8B949E; font-weight: bold; font-style: italic } /* Comment.Special */
+.codehilite .gd { color: #FFA198; background-color: #490202 } /* Generic.Deleted */
+.codehilite .ge { color: #E6EDF3; font-style: italic } /* Generic.Emph */
+.codehilite .ges { color: #E6EDF3; font-weight: bold; font-style: italic } /* Generic.EmphStrong */
+.codehilite .gr { color: #FFA198 } /* Generic.Error */
+.codehilite .gh { color: #79C0FF; font-weight: bold } /* Generic.Heading */
+.codehilite .gi { color: #56D364; background-color: #0F5323 } /* Generic.Inserted */
+.codehilite .go { color: #8B949E } /* Generic.Output */
+.codehilite .gp { color: #8B949E } /* Generic.Prompt */
+.codehilite .gs { color: #E6EDF3; font-weight: bold } /* Generic.Strong */
+.codehilite .gu { color: #79C0FF } /* Generic.Subheading */
+.codehilite .gt { color: #FF7B72 } /* Generic.Traceback */
+.codehilite .g-Underline { color: #E6EDF3; text-decoration: underline } /* Generic.Underline */
+.codehilite .kc { color: #79C0FF } /* Keyword.Constant */
+.codehilite .kd { color: #FF7B72 } /* Keyword.Declaration */
+.codehilite .kn { color: #FF7B72 } /* Keyword.Namespace */
+.codehilite .kp { color: #79C0FF } /* Keyword.Pseudo */
+.codehilite .kr { color: #FF7B72 } /* Keyword.Reserved */
+.codehilite .kt { color: #FF7B72 } /* Keyword.Type */
+.codehilite .ld { color: #79C0FF } /* Literal.Date */
+.codehilite .m { color: #A5D6FF } /* Literal.Number */
+.codehilite .s { color: #A5D6FF } /* Literal.String */
+.codehilite .na { color: #E6EDF3 } /* Name.Attribute */
+.codehilite .nb { color: #E6EDF3 } /* Name.Builtin */
+.codehilite .nc { color: #F0883E; font-weight: bold } /* Name.Class */
+.codehilite .no { color: #79C0FF; font-weight: bold } /* Name.Constant */
+.codehilite .nd { color: #D2A8FF; font-weight: bold } /* Name.Decorator */
+.codehilite .ni { color: #FFA657 } /* Name.Entity */
+.codehilite .ne { color: #F0883E; font-weight: bold } /* Name.Exception */
+.codehilite .nf { color: #D2A8FF; font-weight: bold } /* Name.Function */
+.codehilite .nl { color: #79C0FF; font-weight: bold } /* Name.Label */
+.codehilite .nn { color: #FF7B72 } /* Name.Namespace */
+.codehilite .nx { color: #E6EDF3 } /* Name.Other */
+.codehilite .py { color: #79C0FF } /* Name.Property */
+.codehilite .nt { color: #7EE787 } /* Name.Tag */
+.codehilite .nv { color: #79C0FF } /* Name.Variable */
+.codehilite .ow { color: #FF7B72; font-weight: bold } /* Operator.Word */
+.codehilite .pm { color: #E6EDF3 } /* Punctuation.Marker */
+.codehilite .w { color: #6E7681 } /* Text.Whitespace */
+.codehilite .mb { color: #A5D6FF } /* Literal.Number.Bin */
+.codehilite .mf { color: #A5D6FF } /* Literal.Number.Float */
+.codehilite .mh { color: #A5D6FF } /* Literal.Number.Hex */
+.codehilite .mi { color: #A5D6FF } /* Literal.Number.Integer */
+.codehilite .mo { color: #A5D6FF } /* Literal.Number.Oct */
+.codehilite .sa { color: #79C0FF } /* Literal.String.Affix */
+.codehilite .sb { color: #A5D6FF } /* Literal.String.Backtick */
+.codehilite .sc { color: #A5D6FF } /* Literal.String.Char */
+.codehilite .dl { color: #79C0FF } /* Literal.String.Delimiter */
+.codehilite .sd { color: #A5D6FF } /* Literal.String.Doc */
+.codehilite .s2 { color: #A5D6FF } /* Literal.String.Double */
+.codehilite .se { color: #79C0FF } /* Literal.String.Escape */
+.codehilite .sh { color: #79C0FF } /* Literal.String.Heredoc */
+.codehilite .si { color: #A5D6FF } /* Literal.String.Interpol */
+.codehilite .sx { color: #A5D6FF } /* Literal.String.Other */
+.codehilite .sr { color: #79C0FF } /* Literal.String.Regex */
+.codehilite .s1 { color: #A5D6FF } /* Literal.String.Single */
+.codehilite .ss { color: #A5D6FF } /* Literal.String.Symbol */
+.codehilite .bp { color: #E6EDF3 } /* Name.Builtin.Pseudo */
+.codehilite .fm { color: #D2A8FF; font-weight: bold } /* Name.Function.Magic */
+.codehilite .vc { color: #79C0FF } /* Name.Variable.Class */
+.codehilite .vg { color: #79C0FF } /* Name.Variable.Global */
+.codehilite .vi { color: #79C0FF } /* Name.Variable.Instance */
+.codehilite .vm { color: #79C0FF } /* Name.Variable.Magic */
+.codehilite .il { color: #A5D6FF } /* Literal.Number.Integer.Long */ }
+</style></head><body>
+<header class="topbar"><div class="in"><span class="brand">АкылАй · wake-word</span><a href="ROADMAP_WEEK.html" class=cur>Роадмап на неделю</a><a href="WAKE_WORD_GUIDE.html">Гайд по звуку</a><a href="WAKE_MODEL_ANALYSIS.html">Разбор модели</a><a href="DATASET_ANALYSIS.html">Разбор датасета</a></div></header>
+<div class="layout"><aside><div class="lbl">Содержание</div>
+<ul>
+<li><a href="#обзор">Обзор</a></li>
+<li><a href="#день-1-данные-сплиты-baseline">День 1. Данные, сплиты, baseline</a></li>
+<li><a href="#день-2-внешние-негативы-фон-rir">День 2. Внешние негативы, фон, RIR</a></li>
+<li><a href="#день-3-пайплайн-аугментаций-главный-день">День 3. Пайплайн аугментаций (главный день)</a><ul>
+<li><a href="#цепочка-для-tts-клипов-порядок-важен">Цепочка для TTS-клипов (порядок важен)</a></li>
+<li><a href="#негативы">Негативы</a></li>
+<li><a href="#живые-клипы-c">Живые клипы (C)</a></li>
+<li><a href="#задачи">Задачи</a></li>
+</ul>
+</li>
+<li><a href="#день-4-обучение-v1">День 4. Обучение v1</a></li>
+<li><a href="#день-5-стриминг-оценка-faчас-hard-negative-mining">День 5. Стриминг-оценка, FA/час, hard negative mining</a></li>
+<li><a href="#день-6-подбор-и-улучшения">День 6. Подбор и улучшения</a></li>
+<li><a href="#день-7-финальная-проверка-экспорт-интеграция">День 7. Финальная проверка, экспорт, интеграция</a></li>
+<li><a href="#структура-проекта-к-концу-недели">Структура проекта к концу недели</a></li>
+<li><a href="#риски">Риски</a></li>
+<li><a href="#определение-готово">Определение «готово»</a></li>
+</ul>
+</aside>
+<article><h1 id="роадмап-на-неделю-новая-wake-word-модель-акылай">Роадмап на неделю: новая wake-word модель «АкылАй»</h1>
+<p><strong>Цель недели:</strong> обучить модель, которая на <strong>живых</strong> записях лучше текущей <code>akylay_kws_V_1.pth</code>, и проверить её в стриминге с метрикой FA/час. Модель должна подключаться к <code>app.py</code> без переделки устройства.</p>
+<p><strong>Исходные данные</strong> (см. <a href="DATASET_ANALYSIS.html"><code>DATASET_ANALYSIS.md</code></a>, <a href="WAKE_MODEL_ANALYSIS.html"><code>WAKE_MODEL_ANALYSIS.md</code></a>):</p>
+<ul>
+<li>датасет akylai v2: 34 843 клипа, из них ~96% TTS (26.6 тыс. позитивов, 6.8 тыс. негативов) и ~1 440 живых записей (579 поз. / 862 нег.);</li>
+<li>TTS тихий (−28 dBFS), без шума и комнаты, слово в конце клипа; живые записи громкие, шумные, с клиппингом;</li>
+<li>текущая модель: CRNN ~25K параметров, 40 log-mel, окно 1.04 с, нормализация энергии, порог 0.95.</li>
+</ul>
+<p><strong>Главная идея:</strong> обучаем на TTS, превращённом аугментациями в «живой» звук, а проверяем только на живых записях и длинном фоне.</p>
+<p><strong>Контракт совместимости</strong> (не менять без причины): 16 kHz mono, окно 16 640 отсчётов, <code>MelSpectrogram(n_fft=400, win_length=400, hop_length=160, n_mels=40)</code>, <code>log(clamp 1e-9)</code>, нормализация энергии к 7. Тогда новые веса подходят к <code>model.py</code>.</p>
+<hr />
+<h2 id="обзор">Обзор</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>День</th>
+<th>Тема</th>
+<th>Результат дня</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Данные, сплиты, baseline</td>
+<td>Чистый манифест, сплиты, метрики текущей модели</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Внешние негативы и фон</td>
+<td>Банки шумов, RIR, негативной речи, hard negatives</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Пайплайн аугментаций</td>
+<td><code>augment.py</code> + проверка на слух и по статистикам</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Обучение v1</td>
+<td>Скрипт обучения, первая модель, сравнение с baseline</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Стриминг-оценка и hard negative mining</td>
+<td>FA/час, DET-кривая, v2 на добытых ошибках</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Подбор и улучшения</td>
+<td>Абляции аугментаций, размер модели, порог</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Экспорт, интеграция, отчёт</td>
+<td>Веса для <code>app.py</code>, тест на микрофоне, отчёт</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ориентир по времени: 6–8 часов в день. Обучение маленькой CRNN на CPU занимает десятки минут, на GPU — минуты, так что основное время уйдёт на данные.</p>
+<hr />
+<h2 id="день-1-данные-сплиты-baseline">День 1. Данные, сплиты, baseline</h2>
+<p><strong>Задачи</strong></p>
+<ol>
+<li>Скачать датасет целиком (8 файлов, 3.5 ГБ) через <code>huggingface_hub</code>.</li>
+<li>Прогнать часть II ноутбука <code>akylai_wake_word.ipynb</code> (разделы 11–19) на полных данных.</li>
+<li>Сделать <strong>манифест</strong> <code>manifest.parquet</code> с колонками: <code>row_id, source (tts/real), label, duration_ms, ww_start, ww_end, orig_sr, rms_db, peak, clipped, floor_db, keep</code>.</li>
+<li>Чистка (<code>keep=False</code>): <code>vad_failed_status == "true"</code>, клипы &lt; 300 мс, полная тишина. Прослушать по 20 удалённых, чтобы не выбросить хорошие.</li>
+<li>Конвертировать все клипы в <strong>16 kHz mono float32 WAV</strong> в <code>data/clips/{row_id}.wav</code>. Это ускорит обучение: не надо декодировать parquet и ресемплировать на лету.</li>
+<li><strong>Сплиты:</strong><ul>
+<li><code>train</code>: весь TTS (A+B) + 40% живых (C);</li>
+<li><code>val</code>: 30% живых;</li>
+<li><code>test</code>: 30% живых — <strong>не трогать до дня 7</strong>.
+   Живые делить стратифицированно по метке. Если в C можно выделить сессии записи (одинаковый шум или громкость подряд идущих строк), делить по ним.</li>
+</ul>
+</li>
+<li><strong>Baseline:</strong> метрики текущей модели на <code>val</code> (живые) и на TTS: доля срабатываний на позитивах и негативах при пороге 0.95, ROC-AUC, DET-кривая.</li>
+</ol>
+<p><strong>Результат:</strong> <code>manifest.parquet</code>, <code>splits.json</code>, <code>data/clips/</code>, таблица baseline в <code>reports/day1_baseline.md</code>.</p>
+<p><strong>Проверка:</strong> в train нет ни одного <code>row_id</code> из val/test; доли классов в сплитах совпадают с ожидаемыми.</p>
+<hr />
+<h2 id="день-2-внешние-негативы-фон-rir">День 2. Внешние негативы, фон, RIR</h2>
+<p>В датасете мало негативов и нет фона, поэтому собираем свои банки звуков. Всё в 16 kHz mono.</p>
+<p><strong>Задачи</strong></p>
+<ol>
+<li><strong>Шумы:</strong> MUSAN (<code>noise/</code>, <code>music/</code>) — openslr.org/17. Плюс свои записи 30–60 мин: кухня, улица, ТВ, вентилятор, машина. Особенно ценны записи <strong>с микрофона устройства</strong>.</li>
+<li><strong>RIR:</strong> RIRS_NOISES (openslr.org/28), real + simulated. Плюс сгенерировать 1–2 тыс. RIR через <code>pyroomacoustics</code> (RT60 0.2–1.0 с, комнаты 3–8 м). Сохранить банк в <code>data/rir/</code>.</li>
+<li><strong>Негативная речь:</strong> Common Voice (ky и ru), 5–20 тыс. клипов, нарезанных на окна 1–2 с. Это главный источник реальных негативов.</li>
+<li><strong>Фон для FA/час:</strong> 3–5 часов <strong>непрерывного</strong> аудио без «АкылАй»: подкасты или радио на кыргызском и русском, ТВ, разговоры. Разделить: 1 час на hard negative mining (день 5), остальное — только для теста.</li>
+<li><strong>Hard negatives через тот же TTS</strong> (KaniTTS или Piper): «акыл», «ай», «акылдуу», «Акылбек», «акылман», «Айгүл», «а кыл ай», «окуй», «Акылай» в составе фраз. Генерировать 2–5 тыс. клипов разными голосами и скоростями.</li>
+<li><strong>Частичные слова:</strong> вырезать из TTS-позитивов только первую половину («Акы…») и только конец («…лай»), пометить как негативы.</li>
+</ol>
+<p><strong>Результат:</strong> <code>data/noise/</code>, <code>data/rir/</code>, <code>data/neg_speech/</code>, <code>data/hard_neg/</code>, <code>data/background_long/</code>, обновлённый манифест с колонкой <code>origin</code>.</p>
+<p><strong>Проверка:</strong> прослушать по 10 файлов из каждого банка. Проверить, что ни в одном негативе не звучит «АкылАй»: прогнать текущую модель и прослушать всё, что выше 0.5.</p>
+<hr />
+<h2 id="день-3-пайплайн-аугментаций-главный-день">День 3. Пайплайн аугментаций (главный день)</h2>
+<p>Цель: сделать так, чтобы TTS <strong>по статистикам и на слух</strong> стал похож на живые записи блока C.</p>
+<h3 id="цепочка-для-tts-клипов-порядок-важен">Цепочка для TTS-клипов (порядок важен)</h3>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>#</th>
+<th>Шаг</th>
+<th>Параметры</th>
+<th>Вероятность</th>
+<th>Зачем</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Скорость / темп</td>
+<td>0.85–1.15</td>
+<td>0.5</td>
+<td>Разный темп речи</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Высота тона</td>
+<td>±2 полутона</td>
+<td>0.3</td>
+<td>Больше «голосов»</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Позиция в окне</td>
+<td>слово заканчивается в 0.3–1.0 с от начала окна, до/после — шум или речь</td>
+<td>1.0</td>
+<td>В TTS слово всегда в конце клипа</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Реверберация (RIR)</td>
+<td>банк дня 2, RT60 0.2–1.0 с</td>
+<td>0.6</td>
+<td>Комната</td>
+</tr>
+<tr>
+<td>5</td>
+<td>АЧХ микрофона</td>
+<td>полоса 100–200 Hz … 4–7 kHz, случайный EQ ±6 дБ</td>
+<td>0.5</td>
+<td>Дешёвый микрофон устройства</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Фоновый шум</td>
+<td>SNR 0–25 дБ, MUSAN + свои записи + речь (babble)</td>
+<td>0.8</td>
+<td>В TTS «цифровая» тишина</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Громкость</td>
+<td>−20…+10 дБ</td>
+<td>0.7</td>
+<td>Разная дистанция</td>
+</tr>
+<tr>
+<td>8</td>
+<td>Клиппинг / сатурация</td>
+<td>доля клипа 0–5%, <code>tanh</code>-насыщение</td>
+<td>0.2</td>
+<td>В живых позитивах он есть почти везде</td>
+</tr>
+<tr>
+<td>9</td>
+<td>Кодек / квантование</td>
+<td>μ-law 8 бит, MP3 16–64 kbps</td>
+<td>0.15</td>
+<td>Канал связи</td>
+</tr>
+<tr>
+<td>10</td>
+<td>Нормализация энергии</td>
+<td>как в <code>get_proba</code></td>
+<td>1.0</td>
+<td>Совпадение с инференсом</td>
+</tr>
+<tr>
+<td>11</td>
+<td>SpecAugment</td>
+<td>1–2 маски по частоте до 6 полос, 1–2 по времени до 12 кадров, заполнять средним</td>
+<td>0.5</td>
+<td>Регуляризация</td>
+</tr>
+</tbody>
+</table></div>
+<h3 id="негативы">Негативы</h3>
+<p>Та же цепочка (шаги 1–2, 4–11). Плюс <strong>смеси</strong>: негативная речь + шум. Важно: если клиппинг или шум встречается только у позитивов, модель выучит его как признак ключевого слова.</p>
+<h3 id="живые-клипы-c">Живые клипы (C)</h3>
+<p>Мягкая аугментация: шум (SNR 10–30 дБ, p=0.5), сдвиг, громкость. Без RIR и без сильных искажений: они уже «настоящие».</p>
+<h3 id="задачи">Задачи</h3>
+<ol>
+<li>Написать <code>augment.py</code> с функцией <code>augment(y, kind)</code> и фиксированным <code>seed</code>, используя <code>audiomentations</code> или <code>torch-audiomentations</code> для GPU.</li>
+<li>Сохранить 50 примеров «до / после» в <code>reports/aug_samples/</code>, <strong>прослушать</strong>.</li>
+<li><strong>Сверка статистик:</strong> RMS, шумовой пол, доля клиппинга и средний log-mel спектр у аугментированного TTS и живых записей C. Подкручивать параметры, пока распределения не станут близкими.</li>
+<li>Простой тест домена: обучить логистическую регрессию отличать «аугментированный TTS» от «живого C» по средним log-mel. Чем ближе AUC к 0.5, тем лучше аугментации.</li>
+<li>Замерить скорость: аугментация не должна быть узким местом (<code>num_workers</code> в DataLoader, банк RIR в памяти).</li>
+</ol>
+<p><strong>Результат:</strong> <code>augment.py</code>, <code>reports/day3_augment.md</code> с графиками статистик и AUC теста домена.</p>
+<hr />
+<h2 id="день-4-обучение-v1">День 4. Обучение v1</h2>
+<p><strong>Задачи</strong></p>
+<ol>
+<li><code>dataset.py</code>: читает манифест, вырезает окно 16 640 отсчётов (для позитивов: окно, где слово целиком внутри; для негативов: случайное), применяет <code>augment</code>, считает log-mel <strong>тем же <code>melspec</code></strong>, что в <code>model.py</code>.</li>
+<li><strong>Балансировка:</strong> <code>WeightedRandomSampler</code>, в батче ~30% позитивов, ~70% негативов. Из негативов: 40% речь (Common Voice), 20% TTS-негативы, 20% hard negatives, 20% чистый шум и тишина.</li>
+<li><code>train.py</code>:<ul>
+<li>модель: та же <code>CRNN(TaskConfig(hidden_size=32))</code> — чтобы веса подошли к <code>model.py</code> без изменений;</li>
+<li>Adam, lr 1e-3, cosine, 30–50 эпох, label smoothing 0.05, batch 256;</li>
+<li>логировать на <code>val</code> (живые): loss, ROC-AUC, <strong>FRR при FAR ≤ 1%</strong> и FRR при пороге 0.95;</li>
+<li>сохранять лучший чекпоинт по FRR@FAR, а не по accuracy.</li>
+</ul>
+</li>
+<li><strong>Абляция в первый же день:</strong> v1a — обучение без аугментаций, v1b — с аугментациями. Это покажет, сколько дают аугментации.</li>
+<li>Сравнить v1b с baseline текущей модели на <code>val</code>.</li>
+</ol>
+<p><strong>Результат:</strong> <code>train.py</code>, <code>dataset.py</code>, чекпоинты <code>v1a.pth</code>, <code>v1b.pth</code>, таблица в <code>reports/day4_train.md</code>.</p>
+<p><strong>Ожидание:</strong> на TTS-валидации почти 100% (это нормально и ничего не значит), на живых — заметно хуже. Работаем с цифрами на живых.</p>
+<hr />
+<h2 id="день-5-стриминг-оценка-faчас-hard-negative-mining">День 5. Стриминг-оценка, FA/час, hard negative mining</h2>
+<p><strong>Задачи</strong></p>
+<ol>
+<li><code>eval_stream.py</code>: гонит модель по длинному аудио <strong>как <code>app.py</code></strong>: чанки по 1280, окно 13 чанков, VAD-гейтинг Silero (порог 0.7, HOLD_COUNT 13), refractory 2 с после срабатывания.</li>
+<li>Метрики:<ul>
+<li><strong>FA/час</strong> на фоне из дня 2 (часть для теста);</li>
+<li><strong>FRR в потоке</strong>: вклеить живые позитивы из <code>val</code> в фон со случайными паузами, проверить, сработала ли модель в пределах ±1 с от слова;</li>
+<li><strong>задержка</strong> от конца слова до срабатывания.</li>
+</ul>
+</li>
+<li>DET-кривая «FRR против FA/час» для baseline и v1b.</li>
+<li><strong>Hard negative mining:</strong> прогнать v1b по 1 часу фона для майнинга, собрать окна с P &gt; 0.5, прослушать выборочно, добавить в train как негативы.</li>
+<li>Дообучить → <strong>v2</strong>. Повторить майнинг ещё раз, если время позволяет.</li>
+<li>Попробовать <strong>сглаживание</strong> решения: требовать 2 окна подряд выше порога или усреднять по 3 окнам. Посчитать, как меняются FA/час и задержка.</li>
+</ol>
+<p><strong>Результат:</strong> <code>eval_stream.py</code>, <code>v2.pth</code>, <code>reports/day5_stream.md</code> с DET-кривыми.</p>
+<p><strong>Цель-ориентир:</strong> FRR ≤ 10% на живых при FA/час ≤ 1 (дальше ужесточать).</p>
+<hr />
+<h2 id="день-6-подбор-и-улучшения">День 6. Подбор и улучшения</h2>
+<p>Выбрать 2–3 эксперимента по тому, где больше всего ошибок:</p>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Если проблема</th>
+<th>Что пробовать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Много пропусков на живых</td>
+<td>Сильнее RIR и шум на TTS, больше вес живых позитивов, mixup TTS + живой фон</td>
+</tr>
+<tr>
+<td>Много ложных срабатываний</td>
+<td>Больше hard negatives, ещё раунд майнинга, порог выше, сглаживание</td>
+</tr>
+<tr>
+<td>Модель недообучается</td>
+<td><code>hidden_size</code> 64, 2 свёртки вместо одной; если устройство тянет — BC-ResNet или DS-CNN</td>
+</tr>
+<tr>
+<td>Нестабильность на тишине</td>
+<td>Безопасная нормализация энергии (ограничить усиление), больше «тихих» негативов</td>
+</tr>
+</tbody>
+</table></div>
+<p>Также:</p>
+<ol>
+<li><strong>Абляции аугментаций:</strong> выключать по одной (RIR, шум, клиппинг, позиция) и смотреть, что больше всего влияет на живых.</li>
+<li>Проверить отдельно сложные условия: дальнее поле (RIR с RT60 &gt; 0.7), SNR 0–5 дБ, ТВ на фоне.</li>
+<li>Зафиксировать лучшую конфигурацию → <strong>v3</strong>.</li>
+</ol>
+<p><strong>Результат:</strong> таблица экспериментов <code>reports/day6_experiments.md</code>, <code>v3.pth</code>.</p>
+<p>Если архитектура изменилась, обновить <code>model.py</code> и проверить, что <code>get_proba</code> и <code>app.py</code> работают с новыми весами.</p>
+<hr />
+<h2 id="день-7-финальная-проверка-экспорт-интеграция">День 7. Финальная проверка, экспорт, интеграция</h2>
+<p><strong>Задачи</strong></p>
+<ol>
+<li><strong>Один раз</strong> прогнать v3 и baseline на <code>test</code> (живые) и на тестовом фоне: FRR, FA/час, DET, задержка.</li>
+<li>Выбрать порог по DET-кривой под целевую FA/час (например, 0.5/час) и записать его в <code>config.THRESHOLD_WW</code>.</li>
+<li>Исправить мелочи в инференсе (см. <a href="WAKE_MODEL_ANALYSIS.html"><code>WAKE_MODEL_ANALYSIS.md</code></a>): защита от деления на ноль, <code>torch.inference_mode()</code>, <code>softmax(dim=-1)</code>, путь к весам через <code>__file__</code>.</li>
+<li>Экспорт: TorchScript или ONNX. Опционально INT8 — после квантования <strong>заново подобрать порог</strong> и пересчитать FA/час.</li>
+<li>Тест на устройстве или ноутбуке с микрофоном: 50 произнесений разными людьми с разных расстояний + 1 час работы при включённом ТВ. Записать срабатывания.</li>
+<li>Отчёт <code>reports/final.md</code>: данные, аугментации, метрики baseline и новой модели, порог, известные слабые места, что делать дальше.</li>
+</ol>
+<p><strong>Результат:</strong> <code>akylay_kws_V_2.pth</code> (+ ONNX), обновлённый порог, отчёт.</p>
+<hr />
+<h2 id="структура-проекта-к-концу-недели">Структура проекта к концу недели</h2>
+<div class="codehilite"><pre><span></span><code>wake-word-model/
+  data/
+    akylai_v2/            # исходные parquet
+    clips/                # 16 kHz wav по row_id
+    noise/ rir/ neg_speech/ hard_neg/ background_long/
+  src/
+    prepare_data.py       # манифест, чистка, конвертация, сплиты
+    augment.py
+    dataset.py
+    train.py
+    eval_stream.py
+  reports/
+  checkpoints/
+  manifest.parquet  splits.json
+</code></pre></div>
+
+<h2 id="риски">Риски</h2>
+<div class="tbl"><table>
+<thead>
+<tr>
+<th>Риск</th>
+<th>Что делать</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Мало живых позитивов (579) → шумная оценка</td>
+<td>Записать ещё 200–500 «АкылАй» от 20+ людей на целевом устройстве (лучше в день 1–2)</td>
+</tr>
+<tr>
+<td>Аугментированный TTS всё равно не похож на живой</td>
+<td>Тест домена (день 3), больше живого фона с устройства в шумах</td>
+</tr>
+<tr>
+<td>Нет кыргызской речи для негативов</td>
+<td>Common Voice ky, кыргызские подкасты и радио, YouTube с разрешёнными лицензиями</td>
+</tr>
+<tr>
+<td>Переобучение на val из-за подбора</td>
+<td><code>test</code> трогать только в день 7</td>
+</tr>
+<tr>
+<td>Долгая аугментация</td>
+<td>Предгенерировать RIR, держать шумы в памяти, <code>torch-audiomentations</code> на GPU</td>
+</tr>
+</tbody>
+</table></div>
+<h2 id="определение-готово">Определение «готово»</h2>
+<ul>
+<li>На живом <code>test</code> новая модель лучше baseline по FRR при той же или меньшей FA/час.</li>
+<li>FA/час измерена в потоке с VAD, как в <code>app.py</code>.</li>
+<li>Новые веса работают в <code>app.py</code> без изменения устройства (или изменения описаны).</li>
+<li>Есть отчёт с цифрами и списком слабых мест.</li>
+</ul></article></div><script>
+const links=[...document.querySelectorAll('aside a')];const map=new Map(links.map(a=>[a.getAttribute('href').slice(1),a]));
+const obs=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){links.forEach(l=>l.classList.remove('active'));const a=map.get(e.target.id);if(a){a.classList.add('active');a.scrollIntoView({block:'nearest'})}}})},{rootMargin:'-10% 0px -80% 0px'});
+document.querySelectorAll('article h2[id],article h3[id]').forEach(h=>obs.observe(h));
+</script></body></html>

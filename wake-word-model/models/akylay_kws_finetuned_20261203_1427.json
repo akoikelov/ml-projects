@@ -1,0 +1,69 @@
+{
+ "created": "20261203_1427",
+ "base": "akylay_kws_V_1.pth",
+ "best_variant": "A: lr 1e-4, свёртка заморожена, держимся старых весов",
+ "best_epoch": 5,
+ "epochs": 8,
+ "variants": [
+  {
+   "name": "A: lr 1e-4, свёртка заморожена, держимся старых весов",
+   "lr": 0.0001,
+   "freeze": [
+    "conv"
+   ],
+   "keep_old": 0.01
+  },
+  {
+   "name": "B: lr 3e-5, всё учим, держимся старых весов",
+   "lr": 3e-05,
+   "freeze": [],
+   "keep_old": 0.01
+  },
+  {
+   "name": "C: lr 1e-4, учим только внимание и классификатор",
+   "lr": 0.0001,
+   "freeze": [
+    "conv",
+    "gru"
+   ],
+   "keep_old": 0.0
+  },
+  {
+   "name": "D: lr 3e-4, всё учим (как в первый раз)",
+   "lr": 0.0003,
+   "freeze": [],
+   "keep_old": 0.0
+  }
+ ],
+ "label_smoothing": 0.0,
+ "batch": 256,
+ "epoch_size": 40000,
+ "pos_share": 0.35,
+ "hardneg_boost": 3.0,
+ "recommended_threshold": 0.645,
+ "metrics_old": {
+  "ref: recall": 0.8362989323843416,
+  "ref: FAR": 0.0387243735763098,
+  "holdout: recall": 0.8187919463087249,
+  "holdout: FAR": 0.04491725768321513,
+  "hard-test: FAR": 0.06802721088435375
+ },
+ "metrics_new": {
+  "ref: recall": 0.8398576512455516,
+  "ref: FAR": 0.0387243735763098,
+  "holdout: recall": 0.8154362416107382,
+  "holdout: FAR": 0.04964539007092199,
+  "hard-test: FAR": 0.19387755102040816
+ },
+ "data": [
+  "train-00000-of-00008.parquet",
+  "train-00001-of-00008.parquet",
+  "train-00002-of-00008.parquet",
+  "train-00003-of-00008.parquet",
+  "train-00004-of-00008.parquet",
+  "train-00005-of-00008.parquet",
+  "train-00006-of-00008.parquet",
+  "train-00007-of-00008.parquet",
+  "hard_negatives.parquet"
+ ]
+}

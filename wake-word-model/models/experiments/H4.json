@@ -1,0 +1,1 @@
+{"name": "H4: H3 + трудные негативы раунда 2 (по H3)", "threshold": 0.94, "ref_recall": 0.6263345195729537, "epoch": 3, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.15, "hard_share": 0.25, "mine_round": 2}

@@ -1,0 +1,1 @@
+{"name": "S0: B2 + выбор по FA/ч", "threshold": 0.96, "ref_recall": 0.5551601423487544, "epoch": 5, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.2, "hard_share": 0.0, "mine_round": 0}

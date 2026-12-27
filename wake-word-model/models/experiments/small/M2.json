@@ -1,0 +1,1 @@
+{"name": "M2: «чуткий» — учитель K3, трудные негативы, сильный шум", "hidden": 16, "params": 10539, "teacher": "K3", "threshold": 0.945, "ref_score": 0.2677935943060498, "epoch": 4, "fah_target": 0.5, "confirm_2of3": true, "bank_share": 0.1, "hard_share": 0.35, "noise": "сильный", "distill_alpha": 0.5, "distill_t": 2.0}

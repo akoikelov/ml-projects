@@ -1,0 +1,28 @@
+{
+ "name": "M1+M3 (среднее, веса 0.3/0.7)",
+ "members": [
+  {
+   "tag": "M1",
+   "hidden": 16,
+   "path": "models/experiments/small/M1.pth"
+  },
+  {
+   "tag": "M3",
+   "hidden": 16,
+   "path": "models/experiments/small/M3.pth"
+  }
+ ],
+ "mode": "среднее",
+ "weights": [
+  0.3,
+  0.7
+ ],
+ "threshold": 0.87,
+ "confirm_2of3": true,
+ "fah_target": 0.5,
+ "params": 21078,
+ "budget": 25387,
+ "test_fah_worst": 1.3016815797593335,
+ "holdout_recall": 0.5335570469798657,
+ "holdout_noise": 0.27628635346756153
+}

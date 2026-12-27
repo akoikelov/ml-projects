@@ -1,0 +1,37 @@
+{
+ "created": "20261203_1359",
+ "base": "akylay_kws_V_1.pth",
+ "best_epoch": 1,
+ "epochs": 8,
+ "lr": 0.0003,
+ "batch": 256,
+ "epoch_size": 40000,
+ "pos_share": 0.35,
+ "hardneg_boost": 3.0,
+ "recommended_threshold": 0.65,
+ "metrics_old": {
+  "ref: recall": 0.8362989323843416,
+  "ref: FAR": 0.0387243735763098,
+  "holdout: recall": 0.8187919463087249,
+  "holdout: FAR": 0.04491725768321513,
+  "hard-test: FAR": 0.06802721088435375
+ },
+ "metrics_new": {
+  "ref: recall": 0.3594306049822064,
+  "ref: FAR": 0.002277904328018223,
+  "holdout: recall": 0.30201342281879195,
+  "holdout: FAR": 0.002364066193853428,
+  "hard-test: FAR": 0.02040816326530612
+ },
+ "data": [
+  "train-00000-of-00008.parquet",
+  "train-00001-of-00008.parquet",
+  "train-00002-of-00008.parquet",
+  "train-00003-of-00008.parquet",
+  "train-00004-of-00008.parquet",
+  "train-00005-of-00008.parquet",
+  "train-00006-of-00008.parquet",
+  "train-00007-of-00008.parquet",
+  "hard_negatives.parquet"
+ ]
+}

@@ -1,0 +1,1 @@
+{"name": "K3: K2 + сильный шум (80% окон, SNR −5…25 дБ)", "threshold": 0.965, "ref_recall": 0.38967971530249107, "epoch": 1, "fah_target": 1.0, "confirm_2of3": true, "bank_share": 0.1, "hard_share": 0.35, "noise": "сильный", "sel_snrs": ["как есть", "10 дБ", "5 дБ", "0 дБ"]}
