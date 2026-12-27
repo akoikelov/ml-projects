@@ -1,0 +1,19 @@
+sign-language-model/space/hand_features.py
+  s_7686565794cf68::t_e98b208a51c484 1-126
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "bb4c3602cab0ba7f4b2798a275fc1c7637a12df5",
+  "prompts": {},
+  "sessions": {
+    "s_7686565794cf68": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "6172120d-fd4c-41d0-aa5f-4b73c9c3c082",
+        "model": "claude-opus-5-6"
+      },
+      "human_author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
