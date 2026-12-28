@@ -1,0 +1,16 @@
+sign-language-model/lessons/08_meet_camera.py
+  h_c4faabe64bde4c 1-285
+sign-language-model/notebooks/08_research.ipynb
+  h_c4faabe64bde4c 1-2980
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "5c6d310d36443c1b1ac0b091ba6a0d4bbae606c7",
+  "prompts": {},
+  "humans": {
+    "h_c4faabe64bde4c": {
+      "author": "Aikol Koikelov <aikol.koikelov@railsware.com>"
+    }
+  }
+}
